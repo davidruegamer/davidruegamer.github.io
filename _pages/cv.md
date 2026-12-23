@@ -76,7 +76,7 @@ description: David Rügamer’s academic appointments, honors, conference and ed
   if ("ResizeObserver" in window) {
     const cv = document.getElementById("cv-top");
     const nav = cv.querySelector("nav");
-    const updateOffset = () => cv.style.setProperty("--cv-nav-height", nav.offsetHeight + "px");
+    const updateOffset = () => cv.style.setProperty("--cv-nav-offset", "calc(" + nav.offsetHeight + "px + 1.125rem)");
     updateOffset();
     new ResizeObserver(updateOffset).observe(nav);
   }

@@ -247,7 +247,7 @@ ul.timeline li::before {
 
   section {
     margin-block: 2.5rem;
-    scroll-margin-top: calc(var(--cv-nav-height, 3.5rem) + 1.125rem);
+    scroll-margin-top: var(--cv-nav-offset, 4.625rem);
   }
 
   h2 {
@@ -311,7 +311,7 @@ ul.timeline li::before {
   }
 
   @media screen and (max-width: 899px) {
-    --cv-nav-height: 7rem;
+    --cv-nav-offset: 8.125rem;
 
     nav {
       justify-content: center;

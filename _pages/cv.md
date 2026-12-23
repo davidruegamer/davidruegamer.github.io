@@ -45,7 +45,7 @@ description: David Rügamer’s academic appointments, honors, conference and ed
 
   <section id="funding">
     <h2>Funding and grants</h2>
-    <p>Together with collaborators, I have secured an estimated €3 million in project funding, including support for doctoral researchers.</p>
+    <p>I have secured an estimated €3 million in project funding, including support for doctoral researchers.</p>
     <p>My research has received support from the German Research Foundation (DFG), the Federal Ministry of Research, Technology and Space (BMFTR) through the Munich Center for Machine Learning (MCML), Hightech Agenda Bavaria, baiosphere, Airbus, and NVIDIA.</p>
   </section>
 

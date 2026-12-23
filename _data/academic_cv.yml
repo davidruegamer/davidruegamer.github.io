@@ -1,0 +1,413 @@
+affiliations:
+  - title: Tenure-track Associate Professor
+    detail: Department of Statistics, LMU Munich
+    date: Since Apr 2023
+  - title: Principal Investigator
+    detail: Munich Center for Machine Learning (MCML)
+    date: Since Apr 2023
+  - title: Fellow
+    detail: Konrad Zuse School of Excellence in Reliable AI (relAI)
+    date: Since Dec 2024
+  - title: Member
+    detail: ELLIS
+    date: Since Dec 2024
+  - title: Principal Investigator
+    detail: Research Training Group METEOR
+    date: Since Apr 2026
+
+experience:
+  - title: Interim Professor of Computational Statistics
+    detail: Department of Statistics, TU Dortmund
+    date: Oct 2022 – Mar 2023
+  - title: Interim Associate Professor of Computational Statistics
+    detail: Institute of Statistics, RWTH Aachen University
+    date: Apr 2022 – Sep 2022
+  - title: Interim Associate Professor of Data Science
+    detail: Departments of Statistics and Computer Science, LMU Munich
+    date: Apr 2021 – Mar 2022
+
+# List annual service by conference and year. File continuing appointments under their start year.
+recognition:
+  - title: Lead Program Chair (Position Paper Track), NeurIPS
+    date: 2027
+  - title: General Chair, ProbML
+    date: 2027
+  - title: Senior Area Chair, ICML
+    date: 2027
+  - title: Area Chair, AISTATS
+    date: 2027
+  - title: Area Chair, ECML
+    date: 2027
+  - title: Area Chair, ICLR
+    date: 2027
+  - title: Area Chair, UAI
+    date: 2027
+  - title: Reviewer, CVPR
+    date: 2027
+  - title: Reviewer, WACV
+    date: 2027
+  - title: Position Paper Track Chair, NeurIPS
+    date: 2026
+  - title: Senior Area Chair, NeurIPS
+    date: 2026
+  - title: Program Chair, ProbML
+    date: 2026
+  - title: Oral Session Chair, NeurIPS
+    date: 2026
+  - title: Spotlight paper, ICML
+    date: 2026
+  - title: Spotlight paper, AISTATS
+    date: 2026
+  - title: Area Chair, AISTATS
+    date: 2026
+  - title: Area Chair, ICLR
+    date: 2026
+  - title: Area Chair, ICML
+    date: 2026
+  - title: Area Chair, UAI
+    date: 2026
+  - title: NVIDIA Academic Grant Award
+    date: 2025
+  - title: Best Paper Award runner-up, AABI
+    date: 2025
+  - title: Spotlight paper, NeurIPS
+    date: 2025
+  - title: Oral presentation, AISTATS
+    date: 2025
+  - title: Oral presentation, UAI
+    date: 2025
+  - title: Top reviewer, AISTATS
+    date: 2025
+  - title: Communications Chair, AABI
+    date: 2025
+  - title: Oral Session Chair, AISTATS
+    date: 2025
+  - title: Program Committee, IWSM
+    date: 2025
+  - title: Area Chair, AABI
+    date: 2025
+  - title: Area Chair, ICML
+    date: 2025
+  - title: Area Chair, NeurIPS
+    date: 2025
+  - title: Area Chair, UAI
+    date: 2025
+  - title: Reviewer, AAAI
+    date: 2025
+  - title: Reviewer, AISTATS
+    date: 2025
+  - title: Reviewer, ICCV
+    date: 2025
+  - title: Reviewer, ICLR
+    date: 2025
+  - title: Action Editor, TMLR
+    date: Since 2024
+  - title: ELLIS membership
+    date: 2024
+  - title: relAI fellowship
+    date: 2024
+  - title: Top reviewer, ICML
+    date: 2024
+  - title: Program Committee, CMStatistics
+    date: 2024
+  - title: Area Chair, NeurIPS
+    date: 2024
+  - title: Area Chair, UAI
+    date: 2024
+  - title: Reviewer, AAAI
+    date: 2024
+  - title: Reviewer, AISTATS
+    date: 2024
+  - title: Reviewer, ICLR
+    date: 2024
+  - title: Reviewer, ICML
+    date: 2024
+  - title: Reviewer, UAI
+    date: 2024
+  - title: Program Committee, CMStatistics
+    date: 2023
+  - title: Best Paper Award, ECML
+    date: 2023
+  - title: Best Paper Award, IWSM
+    date: 2023
+  - title: Best Poster Award, AI.BAY
+    date: 2023
+  - title: Best Poster Award, AI and Data Science Symposium
+    date: 2023
+  - title: PI, MCML
+    date: 2023
+  - title: Top reviewer, NeurIPS
+    date: 2023
+  - title: Top reviewer, UAI
+    date: 2023
+  - title: Session Organizer, CMStatistics
+    date: 2023
+  - title: Reviewer, AISTATS
+    date: 2023
+  - title: Reviewer, ICML
+    date: 2023
+  - title: Reviewer, NeurIPS
+    date: 2023
+  - title: Reviewer, UAI
+    date: 2023
+  - title: Session Organizer, CMStatistics
+    date: 2022
+  - title: Associate Editor, AStA
+    date: 2022–2024
+  - title: Guest Editor, AStA
+    date: 2022
+  - title: Session Organizer, Statistische Woche
+    date: 2022
+  - title: Reviewer, AISTATS
+    date: 2022
+  - title: Reviewer, ICML
+    date: 2022
+  - title: Reviewer, NeurIPS
+    date: 2022
+  - title: Reviewer, UAI
+    date: 2022
+  - title: Action Editor, JSS
+    date: Since 2021
+  - title: Top reviewer, UAI
+    date: 2021
+  - title: Reviewer, AISTATS
+    date: 2021
+  - title: Reviewer, ECML
+    date: 2021
+  - title: Reviewer, ICML
+    date: 2021
+  - title: Reviewer, ICMLA
+    date: 2021
+  - title: Reviewer, UAI
+    date: 2021
+  - title: Sponsorship Chair, useR!
+    date: 2020
+  - title: Reviewer, AISTATS
+    date: 2020
+  - title: Reviewer, ECML
+    date: 2020
+  - title: Reviewer, ICML
+    date: 2020
+  - title: Gustav-Adolf Lienert Award for Best Research Paper
+    date: 2018
+  - title: Teaching prize, Department of Statistics, LMU Munich
+    date: 2018
+  - title: Among the top graduates of the master’s program in Statistics
+    date: 2014
+  - title: Among the top graduates of the bachelor’s program in Statistics
+    date: 2013
+
+journals:
+  - Applied Intelligence
+  - Artificial Intelligence in Medicine
+  - Biometrika
+  - Biostatistics
+  - Computational Statistics & Data Analysis
+  - Electronic Journal of Statistics
+  - Engineering Applications of Artificial Intelligence
+  - Imaging Neuroscience
+  - Journal of Computational and Graphical Statistics
+  - Journal of Machine Learning Research
+  - Journal of the American Statistical Association
+  - Multivariate Behavioral Research
+  - Stat
+  - Statistical Modelling
+  - Statistics and Computing
+
+talks:
+  - title: 'BayPFN: A Bavarian Foundation Model'
+    detail: Tabular Foundation Model Workshop, FAU Erlangen, Erlangen, Germany
+    date: Nov 2026
+  - title: Is Bayes Useful in Deep Learning and Applications? (Panelist)
+    detail: Panel Discussion, BayesAI, Edinburgh, UK
+    date: Oct 2026
+  - title: 'Overparametrization: Solving Problems, Creating New Ones'
+    detail: TU Berlin, Berlin, Germany
+    date: Sep 2026
+  - title: On the Epistemic Uncertainty of Overparametrized Neural Networks
+    detail: BNP Workshop, Seoul, South Korea
+    date: Jul 2026
+  - title: Can Microcanonical Langevin Dynamics Leverage Mini-Batch Gradient Noise?
+    detail: ISBA World Meeting, Nagoya, Japan
+    date: Jul 2026
+  - title: Smooth Optimization for Sparse Deep Learning via Overparameterization
+    detail: Seminar, Center for Data Science, Hangzhou, China
+    date: Jun 2026
+  - title: Smooth Optimization for Sparse Learning via Overparameterization
+    detail: Distinguished Lecture, IMS-APRM, Hong Kong
+    date: Jun 2026
+  - title: Uncertainty Quantification in Deep Learning
+    detail: METEOR Lecture, Munich, Germany
+    date: Jun 2026
+  - title: Unit Testing Bayesian Neural Networks
+    detail: Baiosphere Retreat, Speinshart, Germany
+    date: Mar 2026
+  - title: Differentiable Sparsity via D-Gating
+    detail: Spotlight Talk, EurIPS, Copenhagen, Denmark
+    date: Dec 2025
+  - title: Successes in Sampling and Challenges in Amortizing Them
+    detail: Amortized ProbML Workshop, EurIPS, Copenhagen, Denmark
+    date: Dec 2025
+  - title: Overparametrization as a Feature, not a Bug
+    detail: Zuse Institute Berlin, Berlin, Germany
+    date: Nov 2025
+  - title: Uncertainty Quantification for Risk Estimation of AI Systems
+    detail: IABG, Munich, Germany
+    date: Oct 2025
+  - title: 'Semi-Structured Regression: Current Advances and Challenges'
+    detail: Lifespan AI, University of Bremen, Bremen, Germany
+    date: Sep 2025
+  - title: Lessons from Sampling Bayesian Neural Networks
+    detail: Singular Learning Theory Seminar, Online
+    date: Aug 2025
+  - title: 'Reparameterizing Sparsity: Smooth Optimization for Sparse Neural Networks'
+    detail: FAU Erlangen, Erlangen, Germany
+    date: Jul 2025
+  - title: Lessons from Sampling Bayesian Neural Networks
+    detail: Bayes-Duality Workshop, Tokyo, Japan
+    date: Jun 2025
+  - title: 'Semi-Structured Regression: Current Advances and Challenges'
+    detail: Research Seminar, WU Vienna, Vienna, Austria
+    date: Mar 2025
+  - title: Regression in the Age of Neural Networks
+    detail: Transregio TRR 391, TU Dortmund, Dortmund, Germany
+    date: Mar 2025
+  - title: 'Semi-Structured Regression: Current Advances and Challenges'
+    detail: Met Office, UK / Online
+    date: Feb 2025
+  - title: Inference for Semi-Structured Regression
+    detail: Compstat 2024, Gießen, Germany
+    date: Aug 2024
+  - title: Semi-Structured Distributional Regression
+    detail: Bernoulli-IMS 11th World Congress in Probability and Statistics, Bochum, Germany
+    date: Aug 2024
+  - title: Neural Regression Models
+    detail: Statistics and Econometrics Seminar, HU Berlin, Berlin, Germany
+    date: Jun 2024
+  - title: Neural Regression Models
+    detail: Department's Colloquium, TU Clausthal, Clausthal, Germany
+    date: May 2024
+  - title: Semi-Structured Regression
+    detail: 15th Workshop on Stochastic Models, Statistics and Their Applications, Delft, the Netherlands
+    date: Mar 2024
+  - title: Towards Tractable Bayesian Deep Learning
+    detail: Workshop on Uncertainty in Machine Learning, Munich, Germany
+    date: Feb 2024
+  - title: Advances in Statistical Modeling with Neural Networks II
+    detail: CMStatistics, Berlin, Germany
+    date: Dec 2023
+  - title: Advances in Statistical Modeling with Neural Networks I
+    detail: CMStatistics, Berlin, Germany
+    date: Dec 2023
+  - title: From Statistical Modeling to Deep Learning
+    detail: TU Dortmund, Dortmund, Germany
+    date: Oct 2023
+  - title: Fusing Statistics and Machine Learning
+    detail: Inaugural Presentation, LMU Munich, Munich, Germany
+    date: May 2023
+  - title: Neural Structured Additive Learning
+    detail: Workshop on Statistical Learning with Neural Network, Killarney, Ireland
+    date: May 2023
+  - title: Semi-Structured Regression
+    detail: Conference on Applied Statistics in Ireland (CASI), Limerick, Ireland
+    date: May 2023
+  - title: Semi-Structured Regression
+    detail: Research Seminar on AI, RWTH Aachen, Germany
+    date: May 2023
+  - title: Semi-Structured Regression without Constraints
+    detail: LMU Munich, Munich, Germany
+    date: Mar 2023
+  - title: Advances in Statistical Modeling with Neural Networks
+    detail: CMStatistics 2022, London, UK
+    date: Dec 2022
+  - title: Activity Prediction and Explanation using Machine and Deep Learning
+    detail: PhoneStudy Mobile Sensing Colloquium, Munich, Germany
+    date: Dec 2022
+  - title: Factorized Structured Regression
+    detail: ECML-PKDD 2022, Grenoble, France
+    date: Sep 2022
+  - title: Fusing Statistics and Machine Learning
+    detail: LMU Munich, Germany
+    date: Jul 2022
+  - title: Machine Learning Empowered Statistical Modeling
+    detail: University Leiden, The Netherlands
+    date: Mar 2022
+  - title: 'Transforming Autoregression: Interpretable and Expressive Time Series Forecasts'
+    detail: German AI Centers All-Hands Meeting, virtual
+    date: Jan 2022
+  - title: Detecting Patterns in Biological Signals using Machine Learning
+    detail: FAU Erlangen-Nürnberg, Germany
+    date: Jul 2021
+  - title: Graph Networks and Spatio-temporal Disease Models to Predict COVID-19
+    detail: '11th Webinar - COVID-19: Forecasting and Prediction, Virtual Webinar'
+    date: Mar 2021
+  - title: Sampling-based Approaches for Valid Post-Selection Inference
+    detail: Seminar Series in Statistics, KU Leuven, Belgium
+    date: Mar 2021
+  - title: Semi-Structured Deep Distributional Regression
+    detail: DoDSc Kolloquium / SFB 876 Topical Seminar, TU Dortmund, Germany
+    date: Oct 2020
+  - title: Semi-Structured Deep Distributional Regression
+    detail: Statistical Colloquium, UK Bonn, Germany
+    date: Oct 2020
+  - title: Semi-Structured Deep Distributional Regression
+    detail: Munich Center for Machine Learning, Virtual Workshop
+    date: Jul 2020
+  - title: Semi-Structured Deep Distributional Regression
+    detail: Privatissimum, School of Business and Economics, HU Berlin, Germany
+    date: Jul 2020
+  - title: Semi-Structured Deep Distributional Learning
+    detail: Statistics Institutskolloquium, LMU Munich, Germany
+    date: Feb 2020
+
+teaching:
+  - date: Winter term 2026/27
+    courses:
+    - Theory of Modern Inference Methods in Statistics and Machine Learning (Seminar)
+    - Applied Deep Learning (Practical Course)
+    - Consulting Projects in Statistics and Machine Learning (Supervision)
+  - date: Summer term 2026
+    courses:
+    - Deep Learning (Lecture and Lab Session)
+    - Theoretical Foundations of Meta- and In-Context Learning (Seminar)
+    - Applied Deep Learning (Practical Course)
+    - Consulting Projects in Statistics and Machine Learning (Supervision)
+  - date: Winter term 2025/26
+    courses:
+    - Advanced Statistical Modeling (Lecture)
+    - Theoretical Foundations of Deep Learning (Seminar)
+    - Applied Deep Learning (Practical Course)
+    - Consulting Projects in Statistics and Machine Learning (Supervision)
+  - date: Summer term 2025
+    courses:
+    - Advanced Statistical Modeling (Lecture)
+    - Deep Learning (Lecture)
+    - Dynamical Systems in Deep Learning (Seminar)
+    - Applied Deep Learning (Practical Course)
+    - Consulting Projects in Statistics and Machine Learning (Supervision)
+  - date: Winter term 2024/25
+    courses:
+    - Advanced Statistical Modeling (Lecture)
+    - Theoretical Foundations of Deep Learning (Seminar)
+    - Applied Deep Learning (Practical Course)
+    - Consulting Projects in Statistics and Machine Learning (Supervision)
+  - date: Summer term 2024
+    courses:
+    - Advanced Statistical Modeling (Lecture)
+    - Deep Learning (Lecture and Lab Session)
+    - Uncertainty Quantification in Deep Learning (Seminar)
+    - Applied Deep Learning (Practical Course)
+    - Consulting Projects in Statistics and Machine Learning (Supervision)
+  - date: Winter term 2023/24
+    courses:
+    - Foundations of Statistical Modeling (Lecture)
+    - Statistical Inference in Data Science (Seminar)
+    - Applied Deep Learning (Practical Course)
+    - Consulting Projects in Statistics and Machine Learning (Supervision)
+  - date: Summer term 2023
+    courses:
+    - Probability- and Measure-theoretic Foundations of Statistics (Lecture)
+    - Deep Learning (Lecture and Lab Session)
+    - Probabilistic Machine and Deep Learning (Seminar)
+    - Applied Deep Learning (Practical Course)
+    - Consulting Projects in Statistics and Machine Learning (Supervision)

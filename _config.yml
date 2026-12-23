@@ -7,10 +7,10 @@ first_name: David
 last_name: Rügamer
 email: david.ruegamer@gmail.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Homepage of David Rügamer
+  David Rügamer leads the Munich Uncertainty Quantification AI Lab at LMU Munich. His research focuses on Bayesian deep learning, uncertainty quantification and prior-data fitted networks.
 footer_text: >
 
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website  # add your own keywords or leave empty
+keywords: David Rügamer, LMU Munich, Bayesian deep learning, uncertainty quantification, prior-data fitted networks, PFNs
 
 lang: en 
 
@@ -188,6 +188,7 @@ kramdown:
 include: ["_pages"]
 exclude:
   - bin/
+  - "CV_Ruegamer*.zip"
   - CONTRIBUTING.md
   - CUSTOMIZE.md
   - Dockerfile

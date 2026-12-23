@@ -39,6 +39,10 @@ a,
 table.table a {
   color: var(--global-theme-color);
 
+  strong {
+    color: inherit;
+  }
+
   &:hover {
     color: var(--global-theme-color);
     text-decoration: underline;
@@ -207,15 +211,15 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
-.profile.float-right {
-  margin-left: 1rem;
-}
-
-.profile.float-left {
-  margin-right: 1rem;
-}
-
 @media (min-width: 576px) {
+  .profile.float-right {
+    margin-left: 1rem;
+  }
+
+  .profile.float-left {
+    margin-right: 1rem;
+  }
+
   .profile {
     width: 30%;
 
@@ -377,13 +381,51 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+#light-toggle {
+  position: absolute;
+  top: 0.5rem;
+  right: 1rem;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: transparent;
+  border: 1px solid var(--global-divider-color);
+  font-size: 1.15rem;
+  line-height: 1;
+  cursor: pointer;
+
+  &:focus-visible {
+    outline: 2px solid var(--global-theme-color);
+    outline-offset: 2px;
+  }
+}
+
 // Social (bottom)
 
 .social {
   text-align: center;
 
   .contact-icons {
-    font-size: 4rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4em;
+    font-size: clamp(2rem, 6vw, 3rem);
+    line-height: 1;
+    margin-top: 1.5rem;
+
+    .lab-logo {
+      width: 3.5em;
+      height: 1em;
+      background-color: var(--global-text-color);
+      mask: url("../img/muniqai-logo-white.png") center / contain no-repeat;
+
+      &:hover,
+      &:focus-visible {
+        background-color: var(--global-theme-color);
+      }
+    }
 
     a {
       i::before {

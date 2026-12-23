@@ -1,0 +1,11 @@
+<ul class="cv-entries">
+  {% for entry in include.entries %}
+    <li>
+      <div>
+        {{ entry.title | escape }}
+        {% if entry.detail %}<span class="cv-detail">{{ entry.detail | escape }}</span>{% endif %}
+      </div>
+      {% if entry.date %}<span class="cv-date">{{ entry.date }}</span>{% endif %}
+    </li>
+  {% endfor %}
+</ul>

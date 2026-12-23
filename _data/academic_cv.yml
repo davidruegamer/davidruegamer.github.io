@@ -27,6 +27,7 @@ experience:
     date: Apr 2021 – Mar 2022
 
 # List annual service by conference and year. File continuing appointments under their start year.
+# Plain reviewing goes under conference_reviews, not here.
 recognition:
   - title: Lead Program Chair (Position Paper Track), NeurIPS
     date: 2027
@@ -41,10 +42,6 @@ recognition:
   - title: Area Chair, ICLR
     date: 2027
   - title: Area Chair, UAI
-    date: 2027
-  - title: Reviewer, CVPR
-    date: 2027
-  - title: Reviewer, WACV
     date: 2027
   - title: Position Paper Track Chair, NeurIPS
     date: 2026
@@ -92,14 +89,6 @@ recognition:
     date: 2025
   - title: Area Chair, UAI
     date: 2025
-  - title: Reviewer, AAAI
-    date: 2025
-  - title: Reviewer, AISTATS
-    date: 2025
-  - title: Reviewer, ICCV
-    date: 2025
-  - title: Reviewer, ICLR
-    date: 2025
   - title: Action Editor, TMLR
     date: Since 2024
   - title: ELLIS membership
@@ -113,16 +102,6 @@ recognition:
   - title: Area Chair, NeurIPS
     date: 2024
   - title: Area Chair, UAI
-    date: 2024
-  - title: Reviewer, AAAI
-    date: 2024
-  - title: Reviewer, AISTATS
-    date: 2024
-  - title: Reviewer, ICLR
-    date: 2024
-  - title: Reviewer, ICML
-    date: 2024
-  - title: Reviewer, UAI
     date: 2024
   - title: Program Committee, CMStatistics
     date: 2023
@@ -142,14 +121,6 @@ recognition:
     date: 2023
   - title: Session Organizer, CMStatistics
     date: 2023
-  - title: Reviewer, AISTATS
-    date: 2023
-  - title: Reviewer, ICML
-    date: 2023
-  - title: Reviewer, NeurIPS
-    date: 2023
-  - title: Reviewer, UAI
-    date: 2023
   - title: Session Organizer, CMStatistics
     date: 2022
   - title: Associate Editor, AStA
@@ -158,35 +129,11 @@ recognition:
     date: 2022
   - title: Session Organizer, Statistische Woche
     date: 2022
-  - title: Reviewer, AISTATS
-    date: 2022
-  - title: Reviewer, ICML
-    date: 2022
-  - title: Reviewer, NeurIPS
-    date: 2022
-  - title: Reviewer, UAI
-    date: 2022
   - title: Action Editor, JSS
     date: Since 2021
   - title: Top reviewer, UAI
     date: 2021
-  - title: Reviewer, AISTATS
-    date: 2021
-  - title: Reviewer, ECML
-    date: 2021
-  - title: Reviewer, ICML
-    date: 2021
-  - title: Reviewer, ICMLA
-    date: 2021
-  - title: Reviewer, UAI
-    date: 2021
   - title: Sponsorship Chair, useR!
-    date: 2020
-  - title: Reviewer, AISTATS
-    date: 2020
-  - title: Reviewer, ECML
-    date: 2020
-  - title: Reviewer, ICML
     date: 2020
   - title: Gustav-Adolf Lienert Award
     date: 2018
@@ -213,6 +160,31 @@ journals:
   - Stat
   - Statistical Modelling
   - Statistics and Computing
+
+# Conferences reviewed for, with the years. Shown after the journals.
+conference_reviews:
+  - conference: AAAI
+    years: 2024, 2025
+  - conference: AISTATS
+    years: 2020–2025
+  - conference: CVPR
+    years: 2027
+  - conference: ECML
+    years: 2020, 2021
+  - conference: ICCV
+    years: 2025
+  - conference: ICLR
+    years: 2024, 2025
+  - conference: ICML
+    years: 2020–2024
+  - conference: ICMLA
+    years: 2021
+  - conference: NeurIPS
+    years: 2022, 2023
+  - conference: UAI
+    years: 2021–2024
+  - conference: WACV
+    years: 2027
 
 talks:
   - title: 'BayPFN: A Bavarian Foundation Model'

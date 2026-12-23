@@ -36,6 +36,12 @@ description: David Rügamer’s academic appointments, honors, conference and ed
     <h2>Appointments, honors, awards, and professional recognition</h2>
     {% include cv/entries.liquid entries=cv.recognition %}
     <p>I have reviewed manuscripts for {{ cv.journals | array_to_sentence_string | escape }}.</p>
+    {% assign conference_reviews = "" | split: "" %}
+    {% for review in cv.conference_reviews %}
+      {% capture conference_review %}{{ review.conference }} ({{ review.years }}){% endcapture %}
+      {% assign conference_reviews = conference_reviews | push: conference_review %}
+    {% endfor %}
+    <p>I have reviewed for the conferences {{ conference_reviews | array_to_sentence_string | escape }}.</p>
   </section>
 
   <section id="talks">

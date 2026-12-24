@@ -57,7 +57,7 @@ description: David Rügamer’s academic appointments, honors, conference and ed
 
   <section id="publications">
     <h2>Publications</h2>
-    <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}&amp;hl=en"><i class="ai ai-google-scholar" aria-hidden="true"></i> View my publications on Google Scholar</a>
+    <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}&amp;hl=en&amp;sortby=pubdate"><i class="ai ai-google-scholar" aria-hidden="true"></i> View my publications on Google Scholar</a>
   </section>
 
   <section id="teaching">

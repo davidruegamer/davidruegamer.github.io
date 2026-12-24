@@ -340,7 +340,7 @@ teaching:
     - Consulting Projects in Statistics and Machine Learning (Supervision)
   - date: Summer term 2026
     courses:
-    - Deep Learning (Lecture and Lab Session)
+    - Deep Learning (Lecture)
     - Theoretical Foundations of Meta- and In-Context Learning (Seminar)
     - Applied Deep Learning (Practical Course)
     - Consulting Projects in Statistics and Machine Learning (Supervision)
@@ -366,7 +366,7 @@ teaching:
   - date: Summer term 2024
     courses:
     - Advanced Statistical Modeling (Lecture)
-    - Deep Learning (Lecture and Lab Session)
+    - Deep Learning (Lecture)
     - Uncertainty Quantification in Deep Learning (Seminar)
     - Applied Deep Learning (Practical Course)
     - Consulting Projects in Statistics and Machine Learning (Supervision)
@@ -379,7 +379,7 @@ teaching:
   - date: Summer term 2023
     courses:
     - Probability- and Measure-theoretic Foundations of Statistics (Lecture)
-    - Deep Learning (Lecture and Lab Session)
+    - Deep Learning (Lecture)
     - Probabilistic Machine and Deep Learning (Seminar)
     - Applied Deep Learning (Practical Course)
     - Consulting Projects in Statistics and Machine Learning (Supervision)

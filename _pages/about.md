@@ -3,7 +3,7 @@ layout: about
 title: about
 meta_title: David Rügamer | Associate Professor at LMU Munich
 permalink: /
-subtitle: Associate Professor · <a href="https://datascience-lmu.github.io/website/">LMU Munich</a>
+subtitle: Associate Professor · LMU Munich
 
 profile:
   align: right
